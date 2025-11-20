@@ -1,3 +1,1 @@
-
-Master VERSION
-BRANCH VERSION
+Task 6 test update
